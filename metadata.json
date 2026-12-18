@@ -1,0 +1,14 @@
+{
+  "uuid": "temperatures@quick-settings.local",
+  "name": "Temperatures",
+  "description": "Quick Settings widget that reads CPU, GPU, and system temperature sensors on demand when expanded.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "version": 1
+}
