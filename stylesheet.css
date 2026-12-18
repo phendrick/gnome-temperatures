@@ -1,0 +1,68 @@
+.temperatures-scroll-view {
+  max-height: 260px;
+}
+
+.temperatures-list {
+  padding: 2px 12px 6px 12px;
+  spacing: 8px;
+}
+
+.temperatures-group {
+  spacing: 3px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.temperatures-group-first {
+  padding-top: 0;
+  border-top: none;
+}
+
+.temperatures-group-header {
+  spacing: 8px;
+  padding-bottom: 2px;
+}
+
+.temperatures-group-title {
+  font-size: 0.85em;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+}
+
+.temperatures-group-device {
+  font-size: 0.82em;
+}
+
+.temperatures-device-subheader {
+  font-size: 0.85em;
+  font-weight: 600;
+  padding-top: 3px;
+  padding-bottom: 1px;
+}
+
+.temperatures-sensor-row {
+  spacing: 12px;
+  padding: 2px 4px;
+}
+
+.temperatures-sensor-label {
+  font-size: 0.95em;
+}
+
+.temperatures-sensor-value {
+  font-size: 0.95em;
+  font-weight: 600;
+  font-feature-settings: "tnum";
+}
+
+.temperatures-severity-warm {
+  color: #f5c211;
+}
+
+.temperatures-severity-hot {
+  color: #ff6b57;
+}
+
+.temperatures-empty-label {
+  padding: 8px 4px;
+}
